@@ -2,7 +2,7 @@
 
 Daily GitHub traffic, merged by `.github/workflows/traffic.yml` on `main`. GitHub itself keeps only 14 days.
 
-Last update: 2026-12-16
+Last update: 2026-12-17
 
 | | total | sum of daily uniques | days |
 |---|---:|---:|---:|

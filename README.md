@@ -2,12 +2,12 @@
 
 Daily GitHub traffic, merged by `.github/workflows/traffic.yml` on `main`. GitHub itself keeps only 14 days.
 
-Last update: 2026-12-27
+Last update: 2026-12-28
 
 | | total | sum of daily uniques | days |
 |---|---:|---:|---:|
-| clones | 332 | 222 | 52 |
-| views | 34 | 6 | 52 |
+| clones | 335 | 224 | 53 |
+| views | 34 | 6 | 53 |
 
 `npx skills add` and `claude plugin marketplace add` both clone the repo, so clones roughly track installs. Daily uniques summed over days over-count returning users.
 
